@@ -1,0 +1,6 @@
+discord.py[voice]
+python-dotenv
+coqui-tts[codec]
+torch
+torchaudio
+transformers>=4.43,<5.0
